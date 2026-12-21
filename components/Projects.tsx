@@ -6,6 +6,22 @@ import { GithubIcon } from "./icons";
 
 const projects = [
   {
+    name: "RankingLocal — Local Visibility Platform",
+    status: "Completed",
+    description:
+      "A marketing platform that helps local businesses in Cyprus get found on Google Maps and in AI search. It has a free Google visibility audit tool built on the Google Places API, with lead capture, Resend email reports, and Dodo Payments checkout. The site runs in English, Greek and Russian, on a Go (Gin) + PostgreSQL backend in Docker.",
+    stack: [
+      "Go (Gin)",
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "Docker",
+    ],
+    github: "https://github.com/dachiko1233/LocalBoost",
+    demo: "https://rankinglocal.co",
+  },
+  {
     name: "PharmaSense — Pharmacy Inventory & Quality Management",
     status: "Completed",
     description:
